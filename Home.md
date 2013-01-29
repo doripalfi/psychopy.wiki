@@ -1,3 +1,3 @@
 ## PsychoPy Enhancement Proposals (PEPs):
 
-[PEP 1: advanced looping/branching](https://github.com/psychopy/psychopy/wiki/PsychoPy-Enhancement-Proposal-(PEP)-1:-advanced-looping-branching-options)
+[PEP1. Advanced looping and branching options](https://github.com/psychopy/psychopy/wiki/PEP1.-Advanced-looping-and-branching-options)
