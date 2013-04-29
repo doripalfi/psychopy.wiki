@@ -19,3 +19,6 @@ The aim of this is to allow more elaborate experimental designs within PsychoPy 
  * a means to write custom code, based on the current GUI settings, to allow fine-grained control of the conditions/randomization
 
 4. add to the Flow the option of reusing a loop (like inserting a Routine the button could bring up existing loop names or "(new)" and set whether that loop should "restart" or "continue".
+
+Discussed in depth here:
+https://groups.google.com/forum/#!topic/psychopy-dev/6VIYvwtE8qo/discussion
