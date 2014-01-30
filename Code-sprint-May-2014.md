@@ -1,5 +1,7 @@
 Here are some ideas for discussion and or joint work:
 
+ * iohub integration
+
  * issue #231: batch handling of Builder scripts, which involves some wx (real work)
 
  * issue #142: rename a routine (easy)
