@@ -10,10 +10,10 @@ The aim of this is to allow more elaborate experimental designs within PsychoPy 
 
 1. add a 'weights' to conditions file importing. Could also be weight=0 to prevent a condition from running.
 
-2. add a Variable Component to Builder allowing users to create variables without code and have these automatically stored in the data files (based on a check-box control defaulting to True) 
+2. add a Variable Component to Builder allowing users to create variables without code and have these automatically stored in the data files (based on a check-box control defaulting to True)
 
 3. add more controls to the Loop dialog:
- * start creating the conditions with a choice of a file or a variable
+ * <s>start creating the conditions with a choice of a file or a variable</s>
  * allow blocking of conditions using certain keys in the dictionary (Hard to implement currently. Will require work inside data.TrialHandler, not just in the Builder code)
  * add a means to abort the loop based on some (similar to the Stop parameters of regular components, using time, rep or condition code)
  * a means to write custom code, based on the current GUI settings, to allow fine-grained control of the conditions/randomization
