@@ -11,3 +11,6 @@ This project will create an extra built-in stimuli that is called 'color wheel' 
 #Expected Milestones
 
 1. Working Code for a standard colorwheel
+2. Class definition for colorwheel, adding parameters that can be influenced by user
+3. Building the interface the used will interact with to select parameters
+4. Designing colorwheel.png --> button in psychopy builder
